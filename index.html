@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="auramaxxing - a luminous aura interface shaped by transcendence."
+    />
+    <meta name="apple-mobile-web-app-title" content="AURAMAXXING" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #030814;
+      }
+
+      .aura-loader {
+        position: fixed;
+        inset: 0;
+        z-index: 20;
+        overflow: hidden;
+        background: #030814;
+      }
+
+      #loader-webgl {
+        position: fixed;
+        inset: 0;
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+
+      .ambient-video,
+      #aura-webgl,
+      .veil,
+      .side-nav,
+      .site-shell {
+        opacity: 0;
+        animation: critical-reveal 360ms ease 3.1s forwards;
+      }
+
+      body.is-ready .ambient-video,
+      body.is-ready #aura-webgl,
+      body.is-ready .veil,
+      body.is-ready .side-nav,
+      body.is-ready .site-shell {
+        opacity: 1;
+        animation: none;
+      }
+
+      @keyframes critical-reveal {
+        to {
+          opacity: 1;
+        }
+      }
+    </style>
+    <title>AURAMAXXING</title>
+    <script type="module" crossorigin src="/assets/index-BxUZGxIm.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-i7PG14gx.css">
+  </head>
+  <body>
+    <div id="app">
+      <video
+        class="ambient-video"
+        src="/assets/video.mp4"
+        preload="auto"
+        autoplay
+        muted
+        loop
+        playsinline
+      ></video>
+      <div class="aura-loader" aria-hidden="true">
+        <canvas id="loader-webgl"></canvas>
+      </div>
+      <canvas id="aura-webgl" aria-hidden="true"></canvas>
+      <div class="veil" aria-hidden="true"></div>
+
+      <aside class="side-nav" aria-label="Main navigation">
+        <a class="brand-mark" href="#home" aria-label="auramaxxing home">
+          <img src="/assets/logo.png" alt="auramaxxing" />
+        </a>
+
+        <nav class="nav-links">
+          <a href="#home">home</a>
+          <a href="#aura">aura</a>
+          <a href="#visions">visions</a>
+          <a href="#signal">signal</a>
+          <a href="#portal">portal</a>
+        </nav>
+
+        <div class="social-links" aria-label="Social links">
+          <a
+            href="https://x.com/auramaxxingsol_"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Twitter"
+            title="Twitter"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M18.9 2h3.2l-7 8.1 8.2 11.9h-6.4l-5-7.2-5.7 7.2H3l7.5-9.4L2.7 2h6.5l4.5 6.5L18.9 2Zm-1.1 17.9h1.8L8.2 4H6.3l11.5 15.9Z"
+              />
+            </svg>
+          </a>
+          <a
+            href="https://t.me/auramaxxingmeme"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Telegram"
+            title="Telegram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M21.7 3.4c.4-.2.8.1.7.6l-3.1 16.1c-.1.7-.9 1-1.5.6l-4.6-3.6-2.2 2.2c-.2.2-.6.1-.6-.3l.1-4.1 7.7-7c.3-.3-.1-.7-.4-.5l-9.6 6.1-4.1-1.3c-.7-.2-.7-1.1 0-1.4l17.6-7.4Z"
+              />
+            </svg>
+          </a>
+        </div>
+      </aside>
+
+      <main class="site-shell">
+        <section id="home" class="hero" aria-labelledby="hero-title">
+          <div class="hero-copy">
+            <h1 id="hero-title">auramaxxing</h1>
+            <p class="hero-line">A radiant state of presence, clarity, and transcendence beyond the ordinary self.</p>
+          </div>
+
+          <div class="hero-sigil" aria-hidden="true">
+            <img src="/assets/logo.png" alt="" />
+            <span></span>
+          </div>
+        </section>
+
+        <section id="aura" class="signal-band" aria-label="Aura states">
+          <p>ascend</p>
+          <p>purify</p>
+          <p>radiate</p>
+        </section>
+
+        <section id="visions" class="visions" aria-label="Ascension visions">
+          <figure>
+            <img src="/assets/vision-palace.jpg" alt="Radiant aura figure inside a dark palace" />
+            <figcaption>palace body</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/vision-body.jpg" alt="White luminous body surrounded by blue energy" />
+            <figcaption>white core</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/vision-prism.jpg" alt="Prismatic aura burst from a transcendent figure" />
+            <figcaption>prism ascent</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/vision-flame.jpg" alt="Blue and gold luminous figure with glowing hair" />
+            <figcaption>solar aura</figcaption>
+          </figure>
+        </section>
+
+        <section class="field-note" aria-label="Aura field">
+          <span>the field</span>
+          <h2>Energy made visible through attention.</h2>
+          <p>
+            Auramaxxing is the practice of refining presence until it feels luminous, deliberate, and impossible to ignore.
+          </p>
+        </section>
+
+        <section class="protocol-grid" aria-label="Aura protocol">
+          <article>
+            <span>01</span>
+            <h3>cleanse</h3>
+            <p>Remove visual noise, stale signals, and anything that weakens the glow.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>align</h3>
+            <p>Focus posture, breath, and intent into one sharp internal frequency.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>charge</h3>
+            <p>Build pressure in the core until the aura becomes bright and magnetic.</p>
+          </article>
+          <article>
+            <span>04</span>
+            <h3>transmit</h3>
+            <p>Move through the world as a signal, not a reaction.</p>
+          </article>
+        </section>
+
+        <section class="resonance-panel" aria-label="Resonance levels">
+          <div class="resonance-copy">
+            <span>resonance index</span>
+            <h2>Calibrate the glow.</h2>
+          </div>
+          <div class="resonance-list">
+            <div>
+              <span>clarity</span>
+              <i style="--level: 84%"></i>
+            </div>
+            <div>
+              <span>presence</span>
+              <i style="--level: 92%"></i>
+            </div>
+            <div>
+              <span>transcendence</span>
+              <i style="--level: 76%"></i>
+            </div>
+          </div>
+        </section>
+
+        <section id="signal" class="manifest">
+          <div>
+            <span>01</span>
+            <h2>aura as discipline</h2>
+          </div>
+          <div>
+            <span>02</span>
+            <h2>mind in orbit</h2>
+          </div>
+          <div>
+            <span>03</span>
+            <h2>presence at maximum</h2>
+          </div>
+        </section>
+
+        <section id="portal" class="portal">
+          <button type="button" class="portal-trigger">enter the portal</button>
+        </section>
+
+        <section id="contract" class="contract" aria-label="Contract address">
+          <span>contract</span>
+          <button
+            type="button"
+            class="contract-address"
+            data-contract="2ryWMuYm5g3o4d3YrYz6VrhrtKGm8YV7vbJD6a5tpump"
+            aria-label="Copy contract address"
+          >
+            <code>2ryWMuYm5g3o4d3YrYz6VrhrtKGm8YV7vbJD6a5tpump</code>
+          </button>
+        </section>
+      </main>
+    </div>
+
+  </body>
+</html>
